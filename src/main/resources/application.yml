@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: task-management-api
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+    default-property-inclusion: non_absent
+
+server:
+  port: 8080
